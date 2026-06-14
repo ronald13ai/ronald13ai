@@ -23,4 +23,4 @@ Web apps · AI chatbots (RAG, grounded in your own docs) · mobile apps · landi
 
 I build websites, AI chatbots, and mobile apps, with the design to match, and I'll tell you honestly if an idea won't work before you spend on it, not after. You can audit my code before you ever pay.
 
-📫 On Fiverr: _[add your Fiverr profile link here once it's live]_
+📫 Hire me on Fiverr: **[fiverr.com/domamando](https://www.fiverr.com/domamando)**
