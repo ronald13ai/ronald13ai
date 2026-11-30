@@ -1,26 +1,19 @@
-# Hi, I'm Dom 👋
+# Dom
 
-I design and build software that actually ships: **websites, web apps, AI chatbots, mobile apps**, and the design to make them look right.
+Ronald Rodriguez. I build where technology, design and luxury meet: software that has to work flawlessly and feel considered.
 
-I care about the boring parts that actually matter: code that runs without crashing, integrations that handle errors instead of failing silently, and honest validation before anything goes live. I test my work rather than hoping it runs.
+**RONAR** · founder. A life-optimisation app, live on the App Store and the web, designed, built and shipped alone. [ronar.ai](https://ronar.ai)
 
-### 🤖 Featured: [crypto-trading-bot](https://github.com/ronald13ai/crypto-trading-bot)
+**Vitruvian Intelligence** · founding engineer. An execution audit platform: a multi-model AI engine that turns project documentation into scored reports.
 
-Most freelancers ask you to trust a screenshot. I hand you the code. This is a real, working bot you can audit line by line.
+**Naayé Brahm** · creative technologist for a luxury fashion house.
 
-- **105 automated tests**, green in CI
-- Runs live on AWS under Docker
-- `ccxt` exchange layer, crash recovery, dry-run mode, Streamlit dashboard
-- Honest README: it reports where the strategy *underperforms*, not just where it wins
+**RONAR AI** · private document AI, executive intelligence and voice agents for a small number of companies each year. [maison.ronar.ai](https://maison.ronar.ai)
 
-### 🛠️ What I work with
+Most of that work is private. In public:
 
-`Python` · `React / Next.js` · `Node` · `ccxt` · `Docker` · `AWS` · `Figma` · `Flutter / React Native`
+**[Nítido](https://github.com/ronald13ai/nitido)** · share a screen to another Mac on the local network: crisp text, measured latency, ink on top. Native macOS, Swift 6.
 
-Web apps · AI chatbots (RAG, grounded in your own docs) · mobile apps · landing-page & UI design · API integration · TDD
+Flutter · Swift/SwiftUI · TypeScript/Next.js · Python/FastAPI · PostgreSQL/Supabase · LLMs: RAG, agents, voice, evals
 
-### 💬 Hire me
-
-I build websites, AI chatbots, and mobile apps, with the design to match, and I'll tell you honestly if an idea won't work before you spend on it, not after. You can audit my code before you ever pay.
-
-📫 Hire me on Fiverr: **[fiverr.com/domamando](https://www.fiverr.com/domamando)**
+Transportation Design at IED. Based in Turin. English and Spanish. [LinkedIn](https://www.linkedin.com/in/ronald-rodriguez-ai/)
