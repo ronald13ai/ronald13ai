@@ -18,4 +18,4 @@ Most of that work is private. In public:
 
 Flutter · Swift/SwiftUI · TypeScript/Next.js · Python/FastAPI · PostgreSQL/Supabase · LLMs: RAG, agents, voice, evals
 
-Transportation Design at IED. Based in Turin. English and Spanish. [LinkedIn](https://www.linkedin.com/in/ronald-rodriguez-ai/)
+Transportation Design at IED. Based in Turin. English and Spanish. [LinkedIn](https://www.linkedin.com/in/amandoiv/)
