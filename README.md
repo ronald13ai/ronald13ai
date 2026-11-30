@@ -14,6 +14,8 @@ Most of that work is private. In public:
 
 **[Nítido](https://github.com/ronald13ai/nitido)** · share a screen to another Mac on the local network: crisp text, measured latency, ink on top. Native macOS, Swift 6.
 
+**Live:** [RONAR on the App Store](https://ronar.ai/ios) · [maison.ronar.ai](https://maison.ronar.ai) · [panterasocial.com](https://panterasocial.com)
+
 Flutter · Swift/SwiftUI · TypeScript/Next.js · Python/FastAPI · PostgreSQL/Supabase · LLMs: RAG, agents, voice, evals
 
 Transportation Design at IED. Based in Turin. English and Spanish. [LinkedIn](https://www.linkedin.com/in/ronald-rodriguez-ai/)
